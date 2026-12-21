@@ -11,7 +11,7 @@ def test_dynamic_loading():
     driver.get("https://the-internet.herokuapp.com/dynamic_loading/2")
 
     # 2. Найдите и нажмите на кнопку "Start"
-    start_btn = driver.find_element(By.XPATH, "//button[text()='Start']")
+    start_btn = driver.find_element(By.CSS_SELECTOR, "#start button")
     start_btn.click()
 
     # 3. Дождитесь появления текста "Hello World!"
